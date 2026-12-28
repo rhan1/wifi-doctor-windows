@@ -17,7 +17,7 @@ Phù hợp khi: Wi-Fi chậm hoặc chập chờn, gọi video hay chơi game b�
 ## Bạn cần gì
 
 - Máy tính Windows 10 hoặc 11, đang kết nối vào Wi-Fi cần kiểm tra.
-- Một trợ lý AI lập trình có thể chạy lệnh trên máy tính. Hướng dẫn dưới đây dùng Claude Code, cần gói Claude trả phí (Pro trở lên); gói miễn phí không có Claude Code. Các trợ lý cùng loại khác (ví dụ OpenAI Codex) cũng dùng được: chỉ cần gửi cho chúng câu lệnh ở bước 3.
+- Một trợ lý AI lập trình có thể chạy lệnh trên máy tính. Hướng dẫn dưới đây dùng Claude Code, cần gói Claude trả phí (Pro trở lên); gói miễn phí không có Claude Code. Các trợ lý cùng loại khác (ví dụ OpenAI Codex) cũng dùng được: chỉ cần gửi cho chúng câu lệnh ở bước 3. Không có gói trả phí? Xem [Cách miễn phí, làm thủ công](#cách-miễn-phí-làm-thủ-công) bên dưới.
 - Nếu muốn đổi cài đặt router: tài khoản đăng nhập trang quản trị router. Bạn tự gõ mật khẩu. Trợ lý không bao giờ cần mật khẩu của bạn.
 
 ## Cách dùng
@@ -41,6 +41,24 @@ Làm theo https://raw.githubusercontent.com/rhan1/wifi-doctor-windows/main/SKILL
 **4. Làm theo hướng dẫn.** Trợ lý sẽ hỏi vài câu và xin phép trước khi chạy từng lệnh. Hãy ngồi ở vị trí Wi-Fi thường kém. Toàn bộ quá trình mất khoảng 15 đến 30 phút.
 
 Để dùng lại sau này, hãy nói với trợ lý: "Lưu lại thành skill tên wifi-doctor-windows."
+
+## Cách miễn phí, làm thủ công
+
+Không có gói trả phí? Bài kiểm tra này vẫn dùng được với trợ lý chat miễn phí (Claude, ChatGPT hoặc Gemini, trên trình duyệt hoặc ứng dụng điện thoại). Ở đó trợ lý không tự chạy lệnh được, nên bạn chạy lệnh và dán kết quả lại cho nó. Cách này lâu hơn, khoảng 30 đến 45 phút.
+
+**1.** Mở <https://raw.githubusercontent.com/rhan1/wifi-doctor-windows/main/SKILL.md>, chọn tất cả (Ctrl+A) và sao chép (Ctrl+C).
+
+**2.** Mở trợ lý chat, dán đoạn văn bản vào, thêm câu sau ở bên dưới rồi gửi:
+
+```
+Làm theo hướng dẫn ở trên để kiểm tra và tối ưu Wi-Fi của tôi trên Windows. Bạn không thể chạy lệnh trên máy tính của tôi: hãy đưa cho tôi từng khối lệnh một, tôi sẽ chạy trong PowerShell và dán kết quả lại. Trả lời bằng tiếng Việt và giải thích từng bước bằng từ ngữ đơn giản.
+```
+
+**3.** Trên máy tính, mở menu Start, gõ `PowerShell` và mở lên. Với mỗi lệnh trợ lý đưa ra: sao chép, dán vào PowerShell, nhấn Enter, sau đó chọn phần kết quả, sao chép và dán lại vào cuộc trò chuyện.
+
+**4.** Giữ nguyên một cuộc trò chuyện đến khi xong, để trợ lý so sánh được kết quả trước và sau khi thay đổi.
+
+Kết quả có chứa tên mạng và địa chỉ thiết bị của bạn. Trong cuộc trò chuyện riêng thì không sao; đừng đăng công khai.
 
 ## An toàn
 

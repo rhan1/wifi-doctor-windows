@@ -17,7 +17,7 @@ Good for: slow or unstable Wi-Fi, lag in video calls or games, buffering, drops,
 ## What you need
 
 - A PC with Windows 10 or 11, connected to the Wi-Fi you want to check.
-- An AI coding assistant that can run commands on your PC. The steps below use Claude Code, which needs a paid Claude plan (Pro or higher); the free plan does not include it. Other assistants of this kind (for example OpenAI Codex) also work: give them the same sentence from step 3.
+- An AI coding assistant that can run commands on your PC. The steps below use Claude Code, which needs a paid Claude plan (Pro or higher); the free plan does not include it. Other assistants of this kind (for example OpenAI Codex) also work: give them the same sentence from step 3. No paid plan? See [Free, manual way](#free-manual-way) below.
 - To change router settings: the sign-in for your router's settings page. You type it yourself. The assistant never needs your password.
 
 ## How to use it
@@ -41,6 +41,24 @@ Follow https://raw.githubusercontent.com/rhan1/wifi-doctor-windows/main/SKILL.md
 **4. Follow along.** The assistant asks a few questions and asks permission before it runs each command. Sit where the Wi-Fi is usually bad. The whole checkup takes about 15 to 30 minutes.
 
 To keep it for later, ask the assistant: "Save this as a skill named wifi-doctor-windows."
+
+## Free, manual way
+
+No paid plan? The same checkup works in a free chat assistant (Claude, ChatGPT or Gemini, in the browser or the phone app). The assistant cannot run commands there, so you run them and paste the results back. It takes longer, about 30 to 45 minutes.
+
+**1.** Open <https://raw.githubusercontent.com/rhan1/wifi-doctor-windows/main/SKILL.md>, select everything (Ctrl+A) and copy it (Ctrl+C).
+
+**2.** Open the chat assistant, paste the text, add this sentence below it and send:
+
+```
+Follow the instructions above to check and optimize my Wi-Fi on Windows. You cannot run commands on my PC: give me one command block at a time, I will run it in PowerShell and paste the result back. Explain each step in simple words.
+```
+
+**3.** On the PC, open the Start menu, type `PowerShell` and open it. For each command the assistant gives you: copy it, paste it into PowerShell, press Enter, then select the result, copy it and paste it back into the chat.
+
+**4.** Keep the same chat open until the end, so the assistant can compare the results before and after a change.
+
+The results contain your network name and hardware addresses. That is fine in a private chat; do not post them publicly.
 
 ## Safety
 
