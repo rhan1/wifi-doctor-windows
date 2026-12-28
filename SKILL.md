@@ -81,6 +81,8 @@ Test-Link 1.1.1.1           # this PC to the internet
 
 `spikes` counts replies more than 30 ms slower than the median of that run. Run the two tests one after the other, and each one twice. If the router does not answer pings, use another always-on device in the home network instead.
 
+**If ping is blocked.** If every ping fails at once with "General failure", "Unable to contact IP driver" or an access-denied error while web pages still load, your own sandbox is blocking ping; the user's network is not broken, so do not report a fault. Do not substitute web-page load times for the ping test. Either ask the user to allow commands to run outside the sandbox, or hand them the `Test-Link` block above to run in their own PowerShell window and paste the result back. Then continue.
+
 **Large-packet test** (shows tunnel or packet-size trouble):
 
 ```powershell
